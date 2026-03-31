@@ -73,7 +73,7 @@ body {
   font-weight: 600;
 }
 
-/* INPUTS */
+
 .formulario input,
 .formulario select,
 .formulario textarea {
@@ -86,7 +86,7 @@ body {
   transition: 0.2s;
 }
 
-/* FOCO */
+
 .formulario input:focus,
 .formulario select:focus,
 .formulario textarea:focus {
@@ -95,13 +95,12 @@ body {
   background: #fff;
 }
 
-/* TEXTAREA */
 .formulario textarea {
   resize: none;
   height: 80px;
 }
 
-/* BOTÃO SALVAR */
+
 .salvar {
   margin-top: 20px;
   width: 100%;
@@ -119,7 +118,7 @@ body {
   transform: scale(1.03);
 }
 
-/* CONSULTA */
+
 .consulta {
   width: 55%;
   color: #3b1d52;
@@ -127,7 +126,7 @@ body {
   flex-direction: column;
 }
 
-/* BUSCA */
+
 .busca {
   display: flex;
   gap: 10px;
@@ -142,7 +141,7 @@ body {
   background:  rgba(236, 173, 212, 0.85);
 }
 
-/* BOTÕES BUSCA */
+
 .busca button {
   cursor: pointer;
   transition: 0.2s;
@@ -152,7 +151,7 @@ body {
   background: #ddd;
 }
 
-/* RESULTADO */
+
 .resultado {
   flex: 1;
   border-radius: 12px;
@@ -162,7 +161,7 @@ body {
   color: rgba(236, 173, 212, 0.85);
 }
 
-/* CARDS DOS ANIMAIS */
+
 .item {
   background: rgba(255,255,255,0.1);
   padding: 10px;
@@ -170,7 +169,6 @@ body {
   margin-bottom: 10px;
 }
 
-/* BOTÕES EDITAR / EXCLUIR */
 .item button {
   margin-top: 5px;
   margin-right: 5px;
@@ -180,18 +178,17 @@ body {
   cursor: pointer;
 }
 
-/* EDITAR */
+
 .btnEditar {
   background: #ffd166;
 }
 
-/* EXCLUIR */
+
 .btnExcluir {
   background: #ef476f;
   color: rgba(236, 173, 212, 0.85);
 }
 
-/* RESPONSIVO */
 @media (max-width: 900px) {
   .container {
     flex-direction: column;
