@@ -1,0 +1,209 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #cfcfcf, #e6e6e6);
+}
+
+/* FRAME */
+.frame {
+  width: 1100px;
+  max-width: 95%;
+  height: 90vh;
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* FUNDO */
+.bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("https://i.pinimg.com/736x/fd/b8/35/fdb835c22c01d680a43104d175e11618.jpg") no-repeat center/cover;
+  filter: brightness(0.7);
+}
+
+/* CONTAINER */
+.container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  backdrop-filter: blur(10px);
+}
+
+/* FORMULÁRIO */
+.formulario {
+  width: 45%;
+  color: #3b1d52;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.formulario h2 {
+  margin-bottom: 10px;
+}
+
+/* SCROLL */
+.formulario::-webkit-scrollbar {
+  width: 6px;
+}
+.formulario::-webkit-scrollbar-thumb {
+  background: #6a3d8f;
+  border-radius: 10px;
+}
+
+/* LABEL */
+.formulario label {
+  display: block;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* INPUTS */
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(236, 173, 212, 0.85);
+  transition: 0.2s;
+}
+
+/* FOCO */
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: none;
+  transform: scale(1.02);
+  background: #fff;
+}
+
+/* TEXTAREA */
+.formulario textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* BOTÃO SALVAR */
+.salvar {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #3D693D, #2e522e);
+  color:  rgba(236, 173, 212, 0.85);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.salvar:hover {
+  transform: scale(1.03);
+}
+
+/* CONSULTA */
+.consulta {
+  width: 55%;
+  color: #3b1d52;
+  display: flex;
+  flex-direction: column;
+}
+
+/* BUSCA */
+.busca {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.busca input,
+.busca button
+ { padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background:  rgba(236, 173, 212, 0.85);
+}
+
+/* BOTÕES BUSCA */
+.busca button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.busca button:hover {
+  background: #ddd;
+}
+
+/* RESULTADO */
+.resultado {
+  flex: 1;
+  border-radius: 12px;
+  background: rgba(0, 80, 0, 0.75);
+  overflow-y: auto;
+  padding: 10px;
+  color: rgba(236, 173, 212, 0.85);
+}
+
+/* CARDS DOS ANIMAIS */
+.item {
+  background: rgba(255,255,255,0.1);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* BOTÕES EDITAR / EXCLUIR */
+.item button {
+  margin-top: 5px;
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* EDITAR */
+.btnEditar {
+  background: #ffd166;
+}
+
+/* EXCLUIR */
+.btnExcluir {
+  background: #ef476f;
+  color: rgba(236, 173, 212, 0.85);
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .formulario,
+  .consulta {
+    width: 100%;
+  }
+
+  .frame {
+    height: auto;
+  }
+}
